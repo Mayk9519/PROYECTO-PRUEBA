@@ -1,0 +1,4 @@
+#Ignorar mas CSS (si usas Sass)
+css/*.map
+#Sistemas (MAC)
+.DS_Store
