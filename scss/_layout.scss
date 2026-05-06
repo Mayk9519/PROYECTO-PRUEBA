@@ -1,0 +1,109 @@
+.navbar {
+  .navbar-brand {
+    color: $light;
+  }
+  .navbar-toggler-icon {
+    background-color: $light;
+  }
+  .nav-link {
+    color: $light;
+    margin: 0 5px;
+    border-bottom: 2px solid transparent;
+    &:hover {
+      color: $accent;
+      border-bottom: 2px solid $accent;
+    }
+    &.active {
+      color: $primary;
+      border-bottom: 2px solid $primary;
+    }
+  }
+}
+// FIN ESTILOS NAVBAR
+
+// ESTILOS SECCION HERO
+#hero {
+  background: $dark-alt;
+  padding-top: 80px;
+  padding-bottom: 100px;
+  .p-dif span {
+    color: $primary;
+  }
+  h1 {
+    color: $light;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  p {
+    color: $gray;
+    max-width: 400px;
+  }
+  .resaltar {
+    color: $accent;
+    font-weight: 700;
+  }
+  .acciones {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  .btn {
+    padding: 9px 20px;
+    border-radius: 8px;
+    transition:
+      background-color $transition-base,
+      color $transition-base,
+      transform $transition-base;
+  }
+  .btn.btn-principal {
+    background: $primary;
+    color: $light;
+    &:hover {
+      background: $primary-hover;
+      transform: translateY(-2px);
+    }
+  }
+  .btn.btn-secundario {
+    background: transparent;
+    border: 1px solid $accent;
+    color: $accent;
+    &:hover {
+      background: $accent;
+      color: $light;
+      transform: translateY(-2px);
+    }
+  }
+  img {
+    border-radius: 12px;
+  }
+}
+// ESTILOS DE QUERY PARA MOBILE & TABLET
+@media (max-width: 991.98px) {
+  #hero {
+    padding: 40px 20px;
+    p {
+      max-width: none;
+    }
+    .row {
+      text-align: center;
+      justify-content: center;
+    }
+    .acciones {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .btn {
+      margin: 0 auto;
+      width: 100%;
+      max-width: 300px;
+    }
+    img {
+      margin-top: 25px;
+      max-height: 350px;
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}
+// FIN ESTILOS SECCION HERO
