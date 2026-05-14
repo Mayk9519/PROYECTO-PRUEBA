@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es-ES">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,15 +13,21 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Document</title>
+    <title>AMBAR-PIZZA</title>
   </head>
   <body>
-    <!---------------- INICIO SECCION NAVBAR --------------->
+    <!-- =============================================================== -->
+    <!----------- INICIO SECCION ESPECIALIDADES -->
+    <!-- =============================================================== -->
     <header>
       <nav class="navbar navbar-expand-lg">
         <div class="container">
-          <a href="#" class="navbar-brand">LOGO</a>
+          <a href="javascript:void(0)" class="navbar-brand">LOGO</a>
           <button
             class="navbar-toggler"
             type="button"
@@ -36,19 +42,21 @@
           <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav ms-auto">
               <li class="nav-item">
-                <a class="nav-link active" href="#">Inicio</a>
+                <a class="nav-link active" href="javascript:void(0)">Inicio</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Localidades</a>
+                <a class="nav-link" href="javascript:void(0)">Localidades</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Eventos & Bodas</a>
+                <a class="nav-link" href="javascript:void(0)"
+                  >Eventos & Bodas</a
+                >
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Sobre Nosotros</a>
+                <a class="nav-link" href="javascript:void(0)">Sobre Nosotros</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Contacto</a>
+                <a class="nav-link" href="javascript:void(0)">Contacto</a>
               </li>
             </ul>
           </div>
@@ -56,30 +64,38 @@
       </nav>
     </header>
     <!------------- FIN SECCION NAVBAR --------------->
-
     <main>
-      <!------------- INICIO SECCION HERO -->
+      <!-- =============================================================== -->
+      <!----------- INICIO SECCION HERO -->
+      <!-- =============================================================== -->
+
       <section id="hero" class="mt-5">
         <div class="container">
           <div class="row align-items-center">
-            <div class="col-12 col-md-12 col-lg-6">
-              <p class="p-dif mb-3"><span>Sabor que enamora</span></p>
-              <h1 class="mb-3">
-                LA MEJOR <span class="resaltar">PIZZA</span> ARTESANAL
-              </h1>
+            <div class="col-12 col-lg-6">
+              <hgroup>
+                <h2><span class="tagline">Sabor que enamora</span></h2>
+                <h1 class="mb-3">
+                  La mejor <span class="resaltar">PIZZA</span> artesanal
+                </h1>
+              </hgroup>
               <p class="mb-5">
                 Ingredientes frescos, masa artesanal y el toque perfecto en cada
                 bocado.
               </p>
               <div class="acciones">
-                <button class="btn btn-principal">VER MENÙ</button>
-                <button class="btn btn-secundario">NUESTRAS LOCALIDADES</button>
+                <a href="javascript:void(0)" class="btn btn-principal"
+                  >Ver Menú</a
+                >
+                <a href="javascript:void(0)" class="btn btn-secundario"
+                  >Nuestras Localidades</a
+                >
               </div>
             </div>
-            <div class="col-12 col-md-12 col-lg-6">
+            <div class="col-12 col-lg-6">
               <img
                 src="assets/images/hero.webp"
-                alt="imagen de muestra"
+                alt="Pizza de queso horneada en horno artesanal"
                 class="img-fluid"
               />
             </div>
@@ -87,7 +103,433 @@
         </div>
       </section>
       <!----------- FIN SECCION HERO ------------->
+
+      <!-- =============================================================== -->
+      <!----------- INICIO SECCION ESPECIALIDADES -->
+      <!-- =============================================================== -->
+      <section id="especialidades" class="mt-5">
+        <div class="container">
+          <h2 class="text-center">Nuestras Especialidades</h2>
+          <div class="row g-3 text-center">
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card-producto card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Pizza pepperoni crujiente"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Pizzas</h3>
+                  <p class="card-text">
+                    Nuestras pizzas artesanales recién horneadas
+                  </p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ver menu de pizza"
+                    >Ver Mas</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card-producto card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Pastas con salas caseras y frescas"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Pastas</h3>
+                  <p class="card-text">Pastas frescas con salsas caseras</p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ver menu de pastas"
+                    >Ver Mas</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card-producto card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Ensaladas con ingredientes frescos"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Ensaladas</h3>
+                  <p class="card-text">
+                    Ensaladas frescas con ingredientes seleccionados
+                  </p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ver menu de ensaladas"
+                    >Ver Mas</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="card-producto card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Sub con mejores ingredientes"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Sub</h3>
+                  <p>Sub con pan recién horneado o pan fresco</p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ver menu de sub"
+                    >Ver Mas</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-------------- FIN SECCION ESPECIALIDADES ------------------------>
+
+      <!-- =============================================================== -->
+      <!--------------- INICIO SECCION PROMOCIONES ----------------->
+      <!-- =============================================================== -->
+      <section id="promociones" class="mt-5">
+        <div class="container text-center">
+          <h2>Promociones</h2>
+          <div class="row">
+            <div class="col-12 col-md-4">
+              <div class="card-promociones card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Lunes de pepperoni rolls a 1 dolar la pieza"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Lunes</h3>
+                  <p>
+                    Pepperoni rolls $1 cada uno. Aplica en todas nuestras
+                    localidades
+                  </p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ordenar rolls"
+                    >Ordenar</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="card-promociones card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Martes en pizzas large 2 ingredientes"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Martes</h3>
+                  <p>
+                    Pizzas large 2 ingredientes. Aplica en todas nuestras
+                    localidades
+                  </p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ordenar pizzas"
+                    >Ordenar</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="card-promociones card-estilo">
+                <img
+                  src="assets/images/hero.webp"
+                  alt="Miercoles de wings"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <h3>Miércoles</h3>
+                  <p>
+                    Wings a $1 la pieza con la salsa de tu gusto. Aplica en
+                    todas nuestras localidades
+                  </p>
+                  <a
+                    href="javascript:void(0)"
+                    class="btn btn-principal"
+                    aria-label="Ordenar wings"
+                    >Ordenar</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--------------FIN SECCION PROMOCIONES -------------------->
+
+      <!-- =============================================================== -->
+      <!-------------- INICIO SECCION FOOD TRUCK ----------------->
+      <!-- =============================================================== -->
+      <section id="food-truck" class="mt-5">
+        <div class="container text-center">
+          <div class="row align-items-center">
+            <div class="col-12 col-lg-6">
+              <div class="text-body">
+                <h2 class="text-center">Food Truck</h2>
+                <p>Llevamos nuestras pizzas a donde estés:</p>
+                <ol>
+                  <li>Eventos privados</li>
+                  <li>Festivales</li>
+                  <li>Cumpleaños</li>
+                  <li>Empresas</li>
+                </ol>
+                <a href="javascript:void(0)" class="btn btn-principal"
+                  >Contáctanos</a
+                >
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <img
+                src="assets/images/hero.webp"
+                alt="Imagen de nuestro camión de food-truck"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-------------- FIN SECCION FOOD TRUCK ------------------->
+
+      <!-- =============================================================== -->
+      <!-------------- INICIO SECCION LOCALIDADES ----------------->
+      <!-- =============================================================== -->
+      <section id="localidades" class="mt-5">
+        <div class="container text-center">
+          <h2>LOCALIDADES</h2>
+          <div class="row">
+            <div class="col-12">
+              <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseOne"
+                      aria-expanded="true"
+                      aria-controls="collapseOne"
+                    >
+                      Localidad Centro
+                    </button>
+                  </h2>
+                  <div
+                    class="accordion-collapse collapse show"
+                    id="collapseOne"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p><strong>Dirección: </strong>Calle Centro 123</p>
+                      <p><strong>Teléfono: </strong>(555) 123-4567</p>
+                      <p><strong>Horario: </strong>Lunes-Sábado 11:00 - 9:00</p>
+                      <a href="javascript:void(0)" class="btn btn-secundario"
+                        >Localidad Centro</a
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseTwo"
+                    >
+                      Localidad Norte
+                    </button>
+                  </h2>
+                  <div
+                    class="accordion-collapse collapse"
+                    id="collapseTwo"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p><strong>Dirección: </strong>Calle Norte 234</p>
+                      <p><strong>Teléfono: </strong>(666) 234-5678</p>
+                      <p><strong>Horario: </strong>Lunes-Sábado 11:00 - 9:00</p>
+                      <a href="javascript:void(0)" class="btn btn-secundario"
+                        >Localidad Norte</a
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseThree"
+                      aria-expanded="false"
+                      aria-controls="collapseThree"
+                    >
+                      Localidad Sur
+                    </button>
+                  </h2>
+                  <div
+                    class="accordion-collapse collapse"
+                    id="collapseThree"
+                    data-bs-parent="#accordionExample"
+                  >
+                    <div class="accordion-body">
+                      <p><strong>Dirección: </strong>Calle Sur 567</p>
+                      <p><strong>Teléfono: </strong>(777) 345-6789</p>
+                      <p><strong>Horario: </strong>Lunes-Sábado 11:00 - 9:00</p>
+                      <a href="javascript:void(0)" class="btn btn-secundario"
+                        >Localidad Sur</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!------------------ FIN SECCION LOCALIDADES -------------------->
+
+      <!-- =============================================================== -->
+      <!----------- INICIO SECCION FEATURE -->
+      <!-- =============================================================== -->
+      <section id="features">
+        <div class="container mt-5">
+          <h2 class="text-center">¿Por qué elegirnos?</h2>
+          <ul class="row g-3 list-unstyled">
+            <li class="col-12 col-md-6 col-lg-4">
+              <div class="card-feature card-estilo text-center">
+                <div class="icon">
+                  <svg
+                    aria-labelledby="icon-pizza"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <title id="icon-pizza">Icono de pizza</title>
+                    <path
+                      d="M12.89 2.542l8.5 16.517a1 1 0 0 1 -.446 1.354a20.1 20.1 0 0 1 -8.945 2.087l-.522 -.007a20.1 20.1 0 0 1 -8.423 -2.08a1 1 0 0 1 -.443 -1.354l8.5 -16.517a1 1 0 0 1 1.778 0m-7.064 14.64l-.96 1.865l.409 .17a18.2 18.2 0 0 0 6.226 1.276l.5 .007a18.1 18.1 0 0 0 6.708 -1.279l.424 -.176l-.89 -1.728a15.9 15.9 0 0 1 -6.046 1.183a15.9 15.9 0 0 1 -6.37 -1.318m5.174 -4.192a1 1 0 0 0 -1 1l.007 .127a1 1 0 0 0 1.993 -.117l-.007 -.127a1 1 0 0 0 -.993 -.883m2 -2.99a1 1 0 0 0 -1 1l.007 .127a1 1 0 0 0 1.993 -.117l-.007 -.127a1 1 0 0 0 -.993 -.883"
+                    />
+                  </svg>
+                </div>
+                <h3>PIZZA ARTESANAL</h3>
+                <p>
+                  Ingredientes frescos y masa preparada a mano todos los días.
+                </p>
+              </div>
+            </li>
+            <li class="col-12 col-md-6 col-lg-4">
+              <div class="card-feature card-estilo text-center">
+                <div class="icon">
+                  <svg
+                    aria-labelledby="icon-horno"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <title id="icon-horno">
+                      Icono de productos horneados o calientes
+                    </title>
+                    <path
+                      d="M12 12c2 -2.96 0 -7 -1 -8c0 3.038 -1.773 4.741 -3 6c-1.226 1.26 -2 3.24 -2 5a6 6 0 1 0 12 0c0 -1.532 -1.056 -3.94 -2 -5c-1.786 3 -2.791 3 -4 2z"
+                    />
+                  </svg>
+                </div>
+                <h3>RECIEN HORNEADA</h3>
+                <p>
+                  Productos calientes con textura crujiente y sabor
+                  irresistible.
+                </p>
+              </div>
+            </li>
+            <li class="col-12 col-md-6 col-lg-4">
+              <div class="card-feature card-estilo text-center">
+                <div class="icon">
+                  <svg
+                    aria-labelledby="icon-delivery"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                  >
+                    <title id="icon-delivery">
+                      Icono de entrega a domicilio
+                    </title>
+                    <path d="M7 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                    <path d="M17 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                    <path
+                      d="M5 17h-2v-4m-1 -8h11v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5"
+                    />
+                    <path d="M3 9l4 0" />
+                  </svg>
+                </div>
+                <h3>DELIVERY RÁPIDO</h3>
+                <p>Llevamos tu pedido caliente y rápido hasta tu puerta.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!----------- FIN SECCION FEATURES ---------->
     </main>
+
+    <!-- =============================================================== -->
+    <!-------------- INICIO SECCION FOOTER ----------------->
+    <!-- =============================================================== -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <a href="index.html" class="logo">LOGO</a>
+            <nav>
+              <ul>
+                <li>
+                  <a href="javascripT:void(0)">Localidad Centro</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Localidad Norte</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Localidad Sur</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <a href="javascript:void(0)" aria-label="Enlace a facebook"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a href="javascript:void(0)" aria-label="Enlace a instagram"
+              ><i class="bi bi-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 text-center">
+            <p>© 2026 MAYK-PIZZA Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"

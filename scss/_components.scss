@@ -1,0 +1,109 @@
+// ==================================================
+// ESTILOS UNIVERSAL DE BOTONES
+// ==================================================
+.btn.btn-principal {
+  background: $primary;
+  color: $light;
+  &:hover {
+    background: $primary-hover;
+    transform: translateY(-2px);
+  }
+}
+.btn.btn-secundario {
+  background: transparent;
+  border: 1px solid $accent;
+  color: $accent;
+  &:hover {
+    background: $accent;
+    color: $light;
+    transform: translateY(-2px);
+  }
+}
+// ==================================================
+
+// ==================================================
+// ESTILOS UNIVERSAL DE CARDS
+// ==================================================
+.card-estilo {
+  background: $dark-alt;
+  color: $light;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  transition: $transition-base;
+}
+.card-producto {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  .card-img-top {
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+  .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    h3 {
+      color: $light;
+    }
+    p {
+      color: $gray;
+    }
+    .btn {
+      margin-top: auto;
+    }
+  }
+}
+
+// ==================================================
+
+// ==================================================
+// ESTILOS FOOTER
+// ==================================================
+
+footer {
+  margin-top: 20px;
+  border-top: 1px solid $gray;
+  background: $dark;
+  padding: 40px 0;
+  .logo {
+    color: $light;
+    text-decoration: none;
+    font-size: 20px;
+  }
+  nav {
+    ul {
+      list-style: none;
+      padding-left: 0;
+      li a {
+        font-size: 20px;
+        text-decoration: none;
+        color: $gray;
+        border-bottom: 2px solid transparent;
+        &:hover {
+          transition: $transition-base;
+          color: $accent;
+          border-bottom: 2px solid $accent;
+        }
+      }
+    }
+  }
+  a i {
+    list-style: none;
+    color: $gray;
+    font-size: 30px;
+    padding: 0 10px;
+    &:hover {
+      transition: $transition-base;
+      color: $accent;
+    }
+  }
+  p {
+    font-size: 0.9rem;
+    color: $gray;
+  }
+}

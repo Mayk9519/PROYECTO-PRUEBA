@@ -1,3 +1,4 @@
+@charset "UTF-8";
 body {
   font-family: "Inter", sans-serif;
   background: #0f0f0f;
@@ -11,6 +12,7 @@ body {
 }
 .navbar .nav-link {
   color: #ffffff;
+  font-size: 19px;
   margin: 0 5px;
   border-bottom: 2px solid transparent;
 }
@@ -28,8 +30,10 @@ body {
   padding-top: 80px;
   padding-bottom: 100px;
 }
-#hero .p-dif span {
+#hero .tagline {
+  display: block;
   color: #ff6b00;
+  margin-bottom: 30px;
 }
 #hero h1 {
   color: #ffffff;
@@ -53,24 +57,6 @@ body {
   padding: 9px 20px;
   border-radius: 8px;
   transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
-}
-#hero .btn.btn-principal {
-  background: #ff6b00;
-  color: #ffffff;
-}
-#hero .btn.btn-principal:hover {
-  background: #e65c00;
-  transform: translateY(-2px);
-}
-#hero .btn.btn-secundario {
-  background: transparent;
-  border: 1px solid #ffb703;
-  color: #ffb703;
-}
-#hero .btn.btn-secundario:hover {
-  background: #ffb703;
-  color: #ffffff;
-  transform: translateY(-2px);
 }
 #hero img {
   border-radius: 12px;
@@ -104,4 +90,207 @@ body {
     -o-object-fit: cover;
        object-fit: cover;
   }
+}
+#especialidades {
+  margin-bottom: 30px;
+}
+#especialidades h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+#promociones h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+#food-truck {
+  background: #1a1a1a;
+  padding: 60px 0;
+}
+#food-truck h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+#food-truck .text-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#food-truck .text-body p {
+  color: #9a9a9a;
+  font-size: 1.5rem;
+}
+#food-truck .text-body ol {
+  list-style: none;
+  padding-left: 0;
+  color: #9a9a9a;
+}
+#food-truck .text-body ol li::before {
+  content: "✔";
+  color: #ffb703;
+  margin-right: 8px;
+}
+#food-truck .text-body .btn {
+  margin-top: auto;
+}
+#food-truck img {
+  border-radius: 12px;
+}
+
+#localidades {
+  background: #1a1a1a;
+  padding: 60px 0;
+}
+#localidades h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+#localidades .accordion-item {
+  border-color: #9a9a9a;
+  background: #1a1a1a;
+}
+#localidades .accordion-button {
+  background: #ffb703;
+}
+#localidades .accordion-body {
+  background: #1a1a1a;
+}
+#localidades .accordion-body p {
+  color: #9a9a9a;
+}
+#localidades .accordion-body strong {
+  color: #ffffff;
+}
+
+#features .row {
+  justify-content: center;
+}
+#features h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+#features .card-feature {
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+#features .card-feature:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+#features .icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f0f0f;
+  border-radius: 12px;
+  color: #ffb703;
+  width: 80px;
+  height: 80px;
+}
+#features h3 {
+  color: #ffffff;
+  margin-top: 20px;
+}
+#features p {
+  color: #9a9a9a;
+  line-height: 20px;
+}
+
+.btn.btn-principal {
+  background: #ff6b00;
+  color: #ffffff;
+}
+.btn.btn-principal:hover {
+  background: #e65c00;
+  transform: translateY(-2px);
+}
+
+.btn.btn-secundario {
+  background: transparent;
+  border: 1px solid #ffb703;
+  color: #ffb703;
+}
+.btn.btn-secundario:hover {
+  background: #ffb703;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.card-estilo {
+  background: #1a1a1a;
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.card-producto, #promociones .card-promociones {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.card-producto .card-img-top, #promociones .card-promociones .card-img-top {
+  height: 180px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+.card-producto .card-body, #promociones .card-promociones .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card-producto .card-body h3, #promociones .card-promociones .card-body h3 {
+  color: #ffffff;
+}
+.card-producto .card-body p, #promociones .card-promociones .card-body p {
+  color: #9a9a9a;
+}
+.card-producto .card-body .btn, #promociones .card-promociones .card-body .btn {
+  margin-top: auto;
+}
+
+footer {
+  margin-top: 20px;
+  border-top: 1px solid #9a9a9a;
+  background: #0f0f0f;
+  padding: 40px 0;
+}
+footer .logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+}
+footer nav ul {
+  list-style: none;
+  padding-left: 0;
+}
+footer nav ul li a {
+  font-size: 20px;
+  text-decoration: none;
+  color: #9a9a9a;
+  border-bottom: 2px solid transparent;
+}
+footer nav ul li a:hover {
+  transition: 0.3s ease;
+  color: #ffb703;
+  border-bottom: 2px solid #ffb703;
+}
+footer a i {
+  list-style: none;
+  color: #9a9a9a;
+  font-size: 30px;
+  padding: 0 10px;
+}
+footer a i:hover {
+  transition: 0.3s ease;
+  color: #ffb703;
+}
+footer p {
+  font-size: 0.9rem;
+  color: #9a9a9a;
 }/*# sourceMappingURL=style.css.map */

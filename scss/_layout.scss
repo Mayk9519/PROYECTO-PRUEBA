@@ -7,6 +7,7 @@
   }
   .nav-link {
     color: $light;
+    font-size: 19px;
     margin: 0 5px;
     border-bottom: 2px solid transparent;
     &:hover {
@@ -21,13 +22,17 @@
 }
 // FIN ESTILOS NAVBAR
 
+// ========================================================================
 // ESTILOS SECCION HERO
+// ========================================================================
 #hero {
   background: $dark-alt;
   padding-top: 80px;
   padding-bottom: 100px;
-  .p-dif span {
+  .tagline {
+    display: block;
     color: $primary;
+    margin-bottom: 30px;
   }
   h1 {
     color: $light;
@@ -55,24 +60,7 @@
       color $transition-base,
       transform $transition-base;
   }
-  .btn.btn-principal {
-    background: $primary;
-    color: $light;
-    &:hover {
-      background: $primary-hover;
-      transform: translateY(-2px);
-    }
-  }
-  .btn.btn-secundario {
-    background: transparent;
-    border: 1px solid $accent;
-    color: $accent;
-    &:hover {
-      background: $accent;
-      color: $light;
-      transform: translateY(-2px);
-    }
-  }
+
   img {
     border-radius: 12px;
   }
@@ -107,3 +95,142 @@
   }
 }
 // FIN ESTILOS SECCION HERO
+
+// ==================================================================
+// ESTILOS ESPECIALIDADES
+// ==================================================================
+#especialidades {
+  margin-bottom: 30px;
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+}
+// FIN ESTILOS ESPECIALIDADES
+
+// ==================================================================
+// ESTILOS PROMOCIONES
+// ==================================================================
+
+#promociones {
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+  .card-promociones {
+    @extend .card-producto;
+  }
+}
+// FIN ESTILOS PROMOCIONES
+
+// ==================================================================
+// ESTILOS FOOD-TRUCK
+// ==================================================================
+
+#food-truck {
+  background: $dark-alt;
+  padding: 60px 0;
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+  .text-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    p {
+      color: $gray;
+      font-size: 1.5rem;
+    }
+    ol {
+      list-style: none;
+      padding-left: 0;
+      color: $gray;
+      li::before {
+        content: "✔";
+        color: $accent;
+        margin-right: 8px;
+      }
+    }
+    .btn {
+      margin-top: auto;
+    }
+  }
+  img {
+    border-radius: 12px;
+  }
+}
+// FIN ESTILOS FOOD-TRUCK
+
+// ==================================================================
+// ESTILOS LOCALIDADES
+// ==================================================================
+#localidades {
+  background: $dark-alt;
+  padding: 60px 0;
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+  .accordion-item {
+    border-color: $gray;
+    background: $dark-alt;
+  }
+  .accordion-button {
+    background: $accent;
+  }
+  .accordion-body {
+    background: $dark-alt;
+    p {
+      color: $gray;
+    }
+    strong {
+      color: $light;
+    }
+  }
+}
+// FIN SECCION LOCALIDADES
+
+// ==================================================================
+// INICIO ESTILOS FEATURES
+// ==================================================================
+#features {
+  .row {
+    justify-content: center;
+  }
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+  .card-feature {
+    height: 100%;
+    transition:
+      transform $transition-base,
+      box-shadow $transition-base,
+      border-color $transition-base;
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    }
+  }
+  .icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: $dark;
+    border-radius: 12px;
+    color: $accent;
+    width: 80px;
+    height: 80px;
+  }
+  h3 {
+    color: $light;
+    margin-top: 20px;
+  }
+  p {
+    color: $gray;
+    line-height: 20px;
+  }
+}
+// FIN ESTILOS FEATURES
