@@ -29,15 +29,21 @@
   color: $light;
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-  padding: 20px;
+  padding: 15px;
   transition: $transition-base;
+  &:hover {
+    transition: $transition-base;
+    box-shadow: 0 4px 10px rgba(147, 120, 10, 0.714);
+    transform: translateY(-6px);
+  }
 }
 .card-producto {
   display: flex;
   flex-direction: column;
   height: 100%;
   .card-img-top {
-    height: 180px;
+    height: 200px;
+    width: 100%;
     object-fit: cover;
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
@@ -48,6 +54,7 @@
     flex-direction: column;
     gap: 10px;
     h3 {
+      margin-top: 10px;
       color: $light;
     }
     p {

@@ -65,7 +65,7 @@
     border-radius: 12px;
   }
 }
-// ESTILOS DE QUERY PARA MOBILE & TABLET
+// ESTILOS DE QUERY PARA MOBILE & TABLET DEL HERO
 @media (max-width: 991.98px) {
   #hero {
     padding: 40px 20px;
@@ -210,8 +210,11 @@
       box-shadow $transition-base,
       border-color $transition-base;
     &:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+      &:hover {
+        transition: $transition-base;
+        box-shadow: 0 4px 10px rgba(147, 120, 10, 0.714);
+        transform: translateY(-6px);
+      }
     }
   }
   .icon {
@@ -234,3 +237,30 @@
   }
 }
 // FIN ESTILOS FEATURES
+
+// ==================================================================
+// ESTILOS LOCALIDAD - CENTRO
+// ==================================================================
+#menu {
+  background: $dark-alt;
+  padding: 60px 0;
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+  .accordion-item {
+    border-color: $gray;
+    background: $dark-alt;
+  }
+  .accordion-button {
+    background: $accent;
+  }
+  .accordion-body {
+    background: $dark-alt;
+    ul li {
+      text-align: center;
+      list-style: none;
+      color: $gray;
+    }
+  }
+}
