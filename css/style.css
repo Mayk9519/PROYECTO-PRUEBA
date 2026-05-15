@@ -56,7 +56,10 @@ body {
 #hero .btn {
   padding: 9px 20px;
   border-radius: 8px;
-  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
 }
 #hero img {
   border-radius: 12px;
@@ -88,7 +91,7 @@ body {
     max-height: 350px;
     width: 100%;
     -o-object-fit: cover;
-       object-fit: cover;
+    object-fit: cover;
   }
 }
 #especialidades {
@@ -172,7 +175,10 @@ body {
 }
 #features .card-feature {
   height: 100%;
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 #features .card-feature:hover {
   transform: translateY(-6px);
@@ -226,31 +232,37 @@ body {
   transition: 0.3s ease;
 }
 
-.card-producto, #promociones .card-promociones {
+.card-producto,
+#promociones .card-promociones {
   display: flex;
   flex-direction: column;
   height: 100%;
 }
-.card-producto .card-img-top, #promociones .card-promociones .card-img-top {
+.card-producto .card-img-top,
+#promociones .card-promociones .card-img-top {
   height: 180px;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-top-left-radius: 12px;
   border-top-right-radius: 12px;
 }
-.card-producto .card-body, #promociones .card-promociones .card-body {
+.card-producto .card-body,
+#promociones .card-promociones .card-body {
   flex: 1;
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-.card-producto .card-body h3, #promociones .card-promociones .card-body h3 {
+.card-producto .card-body h3,
+#promociones .card-promociones .card-body h3 {
   color: #ffffff;
 }
-.card-producto .card-body p, #promociones .card-promociones .card-body p {
+.card-producto .card-body p,
+#promociones .card-promociones .card-body p {
   color: #9a9a9a;
 }
-.card-producto .card-body .btn, #promociones .card-promociones .card-body .btn {
+.card-producto .card-body .btn,
+#promociones .card-promociones .card-body .btn {
   margin-top: auto;
 }
 
@@ -293,4 +305,4 @@ footer a i:hover {
 footer p {
   font-size: 0.9rem;
   color: #9a9a9a;
-}/*# sourceMappingURL=style.css.map */
+} /*# sourceMappingURL=style.css.map */
