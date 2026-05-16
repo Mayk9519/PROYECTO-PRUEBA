@@ -1,27 +1,3 @@
-.navbar {
-  .navbar-brand {
-    color: $light;
-  }
-  .navbar-toggler-icon {
-    background-color: $light;
-  }
-  .nav-link {
-    color: $light;
-    font-size: 19px;
-    margin: 0 5px;
-    border-bottom: 2px solid transparent;
-    &:hover {
-      color: $accent;
-      border-bottom: 2px solid $accent;
-    }
-    &.active {
-      color: $primary;
-      border-bottom: 2px solid $primary;
-    }
-  }
-}
-// FIN ESTILOS NAVBAR
-
 // ========================================================================
 // ESTILOS SECCION HERO
 // ========================================================================
@@ -237,30 +213,3 @@
   }
 }
 // FIN ESTILOS FEATURES
-
-// ==================================================================
-// ESTILOS LOCALIDAD - CENTRO
-// ==================================================================
-#menu {
-  background: $dark-alt;
-  padding: 60px 0;
-  h2 {
-    color: $light;
-    margin-bottom: 20px;
-  }
-  .accordion-item {
-    border-color: $gray;
-    background: $dark-alt;
-  }
-  .accordion-button {
-    background: $accent;
-  }
-  .accordion-body {
-    background: $dark-alt;
-    ul li {
-      text-align: center;
-      list-style: none;
-      color: $gray;
-    }
-  }
-}
