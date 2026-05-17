@@ -390,4 +390,39 @@ footer p {
 }
 #form-contacto .ratio {
   margin-top: 40px;
+}
+
+#historia {
+  padding: 60px 0;
+}
+#historia h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+#historia p {
+  color: #9a9a9a;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.5;
+}
+#historia p:last-child {
+  margin-bottom: 0;
+}
+
+#mision-vision {
+  padding: 60px 0;
+}
+#mision-vision h2 {
+  color: #ffb703;
+}
+#mision-vision i {
+  margin-bottom: 20px;
+  color: #ff6b00;
+  font-size: 40px;
+}
+#mision-vision p {
+  color: #9a9a9a;
+  font-size: 1.2rem;
+  line-height: 1.5;
 }/*# sourceMappingURL=style.css.map */

@@ -102,3 +102,41 @@
 }
 
 // FIN ESTILOS FORM CONTACTO
+
+// ==================================================================
+// ESTILOS NOSOTROS
+// ==================================================================
+#historia {
+  padding: 60px 0;
+  h2 {
+    color: $light;
+    margin-bottom: 20px;
+  }
+  p {
+    color: $gray;
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.5;
+  }
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+#mision-vision {
+  padding: 60px 0;
+  h2 {
+    color: $accent;
+  }
+  i {
+    margin-bottom: 20px;
+    color: $primary;
+    font-size: 40px;
+  }
+  p {
+    color: $gray;
+    font-size: 1.2rem;
+    line-height: 1.5;
+  }
+}
