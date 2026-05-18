@@ -19,6 +19,20 @@
       border-bottom: 2px solid $primary;
     }
   }
+  .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+  }
+  .dropdown-menu {
+    background: $dark;
+    padding-top: 10px;
+    .dropdown-item {
+      background: transparent;
+      color: $light;
+      &:hover {
+        color: $accent;
+      }
+    }
+  }
 }
 // FIN ESTILOS NAVBAR
 
