@@ -188,7 +188,10 @@ footer p {
     width: 100%;
     max-width: 300px;
   }
-  #hero img {
+  #hero .col-12 {
+    padding: 20px auto;
+  }
+  #hero .col-12 img {
     margin-top: 25px;
     max-height: 350px;
     width: 100%;
@@ -425,4 +428,44 @@ footer p {
   color: #9a9a9a;
   font-size: 1.2rem;
   line-height: 1.5;
+}
+
+#bodas, #eventos {
+  padding: 60px 0;
+}
+#bodas h2, #eventos h2 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+#bodas .container, #eventos .container {
+  background: #1a1a1a;
+}
+#bodas .container .row > .col-md-6:first-child, #eventos .container .row > .col-md-6:first-child {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#bodas .container p, #eventos .container p {
+  text-align: center;
+  color: #9a9a9a;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+#bodas .container .accion, #eventos .container .accion {
+  text-align: center;
+}
+#bodas .container .accion a, #eventos .container .accion a {
+  margin-bottom: 20px;
+}
+#bodas .container img, #eventos .container img {
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+#eventos .row > .col-md-6:last-child {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }/*# sourceMappingURL=style.css.map */

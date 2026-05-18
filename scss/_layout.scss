@@ -62,11 +62,14 @@
       width: 100%;
       max-width: 300px;
     }
-    img {
-      margin-top: 25px;
-      max-height: 350px;
-      width: 100%;
-      object-fit: cover;
+    .col-12 {
+      padding: 20px auto;
+      img {
+        margin-top: 25px;
+        max-height: 350px;
+        width: 100%;
+        object-fit: cover;
+      }
     }
   }
 }

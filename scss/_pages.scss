@@ -140,3 +140,51 @@
     line-height: 1.5;
   }
 }
+// FIN ESTILOS NOSOTROS
+
+// ==================================================================
+// ESTILOS BODAS & EVENTOS
+// ==================================================================
+#bodas {
+  padding: 60px 0;
+  h2 {
+    text-align: center;
+    color: $light;
+    margin-bottom: 20px;
+  }
+  .container {
+    background: $dark-alt;
+    .row > .col-md-6:first-child {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    p {
+      text-align: center;
+      color: $gray;
+      font-size: 1.2rem;
+      line-height: 1.5;
+    }
+    .accion {
+      text-align: center;
+      a {
+        margin-bottom: 20px;
+      }
+    }
+    img {
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+#eventos {
+  @extend #bodas;
+  .row > .col-md-6:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+// FIN ESTILOS BODAS Y EVENTOS
