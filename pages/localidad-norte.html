@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="es-ES">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>Localidad-Centro</title>
+  </head>
+  <body>
+    <!-- =============================================================== -->
+    <!----------- INICIO SECCION NAVBAR -->
+    <!-- =============================================================== -->
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a href="../index.html" class="navbar-brand">AMBAR-PIZZA</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="../index.html">Inicio</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="javascript:void(0)"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  >Localidades</a
+                >
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="../pages/localidad-sur.html"
+                      >Localidad Sur</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      href="../pages/localidad-norte.html"
+                      >Localidad Norte</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../pages/eventos.html"
+                  >Eventos & Bodas</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../pages/nosotros.html"
+                  >Sobre Nosotros</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="../pages/contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!------------- FIN SECCION NAVBAR --------------->
+    <main>
+      <!-- =============================================================== -->
+      <!----------- INICIO SECCION HERO -->
+      <!-- =============================================================== -->
+
+      <section id="hero" class="mt-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-12 col-lg-6">
+              <hgroup>
+                <h2><span class="tagline">Localidad Norte</span></h2>
+                <h1 class="mb-3">
+                  La mejor <span class="resaltar">PIZZA</span> artesanal
+                </h1>
+              </hgroup>
+              <p class="mb-5">
+                En pleno centro de la ciudad te esperamos con nuestras pizzas
+                artesanales, pastas caseras y el mejor servicio. ¡Visítanos en
+                Calle Centro 123!
+              </p>
+              <div class="acciones">
+                <a href="#menu" class="btn btn-principal">Ver Menú</a>
+                <a href="#encuentranos" class="btn btn-secundario"
+                  >Encuentranos</a
+                >
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <img
+                src="../assets/images/hero.webp"
+                alt="Pizza de queso horneada en horno artesanal"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!----------- FIN SECCION HERO ------------->
+
+      <!-- =============================================================== -->
+      <!----------- INICIO SECCION MENU -->
+      <!-- =============================================================== -->
+      <section id="menu" class="mt-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h2 class="text-center">NUESTRO MENÚ</h2>
+              <div class="accordion" id="accordionMenu">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#menuPizza"
+                      aria-expanded="true"
+                      aria-controls="menuPizza"
+                    >
+                      Pizzas
+                    </button>
+                  </h2>
+                  <div
+                    id="menuPizza"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#accordionMenu"
+                  >
+                    <div class="accordion-body">
+                      <ul>
+                        <li>Pepperoni</li>
+                        <li>Supreme</li>
+                        <li>Margarita</li>
+                        <li>3 Queso</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#menuPastas"
+                      aria-expanded="false"
+                      aria-controls="menuPastas"
+                    >
+                      Pastas
+                    </button>
+                  </h2>
+                  <div
+                    id="menuPastas"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionMenu"
+                  >
+                    <div class="accordion-body">
+                      <ul>
+                        <li>Fettuccine Pollo Alfredo</li>
+                        <li>Spaghetti con Albondigas</li>
+                        <li>Fusilli Primavera</li>
+                        <li>Lasagna</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#menuEnsaladas"
+                      aria-expanded="false"
+                      aria-controls="menuEnsaladas"
+                    >
+                      Ensaladas
+                    </button>
+                  </h2>
+                  <div
+                    id="menuEnsaladas"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionMenu"
+                  >
+                    <div class="accordion-body">
+                      <ul>
+                        <li>Mixta</li>
+                        <li>Caesar</li>
+                        <li>Pasta Salad</li>
+                        <li>Rasta Salad</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#menuSub"
+                      aria-expanded="false"
+                      aria-controls="menuSub"
+                    >
+                      Sub
+                    </button>
+                  </h2>
+                  <div
+                    id="menuSub"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#accordionMenu"
+                  >
+                    <div class="accordion-body">
+                      <ul>
+                        <li>Albóndigas</li>
+                        <li>Pollo</li>
+                        <li>Vegetariano</li>
+                        <li>Jamón y Queso</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!------------------ FIN SECCION MENU -------------------->
+
+      <!-- =============================================================== -->
+      <!-------------- INICIO SECCION ENCUENTRANOS ----------------->
+      <!-- =============================================================== -->
+      <section id="encuentranos" class="mt-5">
+        <div class="container">
+          <h2 class="text-center">ENCUENTRANOS</h2>
+          <div class="row">
+            <div class="col-12">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27567.424949056352!2d-97.78080139859492!3d30.267629225034387!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b50a22f2576f%3A0xfded6e1aca5cba6!2sDowntown%20Austin%2C%20Austin%2C%20Texas!5e0!3m2!1ses-419!2sus!4v1778819046012!5m2!1ses-419!2sus"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- =============================================================== -->
+    <!-------------- INICIO SECCION FOOTER ----------------->
+    <!-- =============================================================== -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <a href="../index.html" class="logo">AMBAR-PIZZA</a>
+            <nav>
+              <ul>
+                <li>
+                  <a href="../pages/localidad-centro.html">Localidad Centro</a>
+                </li>
+                <li>
+                  <a href="../pages/localidad-sur.html">Localidad Sur</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div class="col-12 col-md-6 text-center text-md-end">
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Enlace a facebook"
+              ><i class="bi bi-facebook"></i
+            ></a>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Enlace a instagram"
+              ><i class="bi bi-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12 text-center">
+            <p>© 2026 AMBAR-PIZZA Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
